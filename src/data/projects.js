@@ -10,7 +10,7 @@ tech: ['React', 'CSS'],
 category: 'web',
 featured: true,
 liveUrl: 'https://premnavi.netlify.app/',
-githubUrl: 'https://github.com/prem-navi/portfolio_website_premnavi'
+githubUrl: 'https://github.com/prem-navi/react-portfolio-two-main'
 },
 
 ];
